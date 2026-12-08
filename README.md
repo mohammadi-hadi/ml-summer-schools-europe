@@ -40,7 +40,7 @@ Two schools I attended have no stable long-lived site (the Explainable AI Summer
 
 - Applications for summer editions cluster **January–April**, with decisions April–May. If you are reading this in autumn, set calendar reminders now; several schools close in a two-week window and do not extend.
 - Competitive schools (EEML, LxMLS, MLSS editions) regularly report acceptance rates well under half. Apply to two or three, not one.
-- Some schools run tracks or cohorts (OxML); applying early cohorts usually means less competition than the popular mid-summer ones.
+- Some schools run tracks or cohorts (OxML); applying to early cohorts usually means less competition than the popular mid-summer ones.
 
 ## Funding it
 
