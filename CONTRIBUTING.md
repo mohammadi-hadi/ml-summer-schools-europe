@@ -11,8 +11,8 @@ Additions and corrections are welcome.
 
 ## Corrections
 
-Dates and venues drift. If a link is dead or a "usually" is no longer true, open an issue or a PR — the link checker runs weekly, but human eyes catch more.
+Dates and venues drift. If a link is dead or a "usually" is no longer true, open an issue or a PR; the link checker runs weekly, but human eyes catch more.
 
 ## Style
 
-Keep descriptions short and factual. No rankings — schools differ by focus, not by rank.
+Keep descriptions short and factual. No rankings: schools differ by focus, not by rank.
